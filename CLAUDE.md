@@ -1,11 +1,11 @@
-# CLAUDE.md — ZeroClaw Agent Engineering Protocol
+# CLAUDE.md — SRVLLC Runtime Agent Engineering Protocol
 
 This file defines the default working protocol for Claude agents in this repository.
 Scope: entire repository.
 
 ## 1) Project Snapshot (Read First)
 
-ZeroClaw is a Rust-first autonomous agent runtime optimized for:
+SRVLLC Runtime is an AI-first autonomous agent runtime optimized for:
 
 - high performance
 - high efficiency
